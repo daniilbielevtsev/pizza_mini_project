@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza admin panel</title>
+    <link rel="stylesheet" href="./style/index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <a href="#" class="logo">Pizza Admin Panel</a>
+      </header>
+      <main class="main">
+        <div class="functional__menu">
+          <ul class="functional__list">
+            <li class="functional__item">
+              <button class="btn">Pizza</button>
+            </li>
+            <li class="functional-item">
+              <button class="btn">Settings</button>
+            </li>
+          </ul>
+        </div>
+        <div class="pizza">
+          <ul class="pizza__control">
+            <li class="control__item">
+              <button class="btn" data-Refresh>Refresh</button>
+            </li>
+            <li class="control__item">
+              <button class="btn">New Pizza</button>
+            </li>
+          </ul>
+          <div class="pizza__box" data-pizza></div>
+        </div>
+      </main>
+    </div>
+
+    <div class="modal">
+      <form action="create" class="create-form" data-createPizzaForm>
+        <input
+          name="pizza__name"
+          type="name"
+          class="create-form"
+          placeholder="name"
+        />
+        <input
+          name="pizza__price"
+          type="number"
+          class="create-form"
+          placeholder="price"
+        />
+        <input
+          name="pizza__ingredients"
+          type="text"
+          class="create-form"
+          placeholder="ingredients"
+        />
+        <input
+          name="pizza__img"
+          type="url"
+          class="create-form"
+          placeholder="Url"
+        />
+        <buttom class="create-form__button" data-createButton>Add</buttom>
+      </form>
+    </div>
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
