@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pizza admin panel</title>
     <link rel="stylesheet" href="./style/index.css" />
+    <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
     <div class="container">
@@ -39,30 +40,30 @@
     <div class="modal">
       <form action="create" class="create-form" data-createPizzaForm>
         <input
-          name="pizza__name"
+          name="pizzaName"
           type="name"
           class="create-form"
           placeholder="name"
         />
         <input
-          name="pizza__price"
+          name="pizzaPrice"
           type="number"
           class="create-form"
           placeholder="price"
         />
         <input
-          name="pizza__ingredients"
+          name="pizzaIngredients"
           type="text"
           class="create-form"
           placeholder="ingredients"
         />
         <input
-          name="pizza__img"
+          name="pizzaImg"
           type="url"
           class="create-form"
           placeholder="Url"
         />
-        <buttom class="create-form__button" data-createButton>Add</buttom>
+        <button class="create-form__button" data-createButton>Add</button>
       </form>
     </div>
     <script type="module" src="./index.js"></script>

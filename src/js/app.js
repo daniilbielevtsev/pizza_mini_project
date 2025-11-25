@@ -1,5 +1,5 @@
 // console.log("Pizza!");
-import { getPizzas } from "./api/pizzas";
+import { createPizza, getPizzas } from "./api/pizzas";
 import Handelbars from "handlebars";
 import pizzaListTemplate from "bundle-text:./templates/pizza__list.hbs";
 const pizzaList = document.querySelector("[data-pizza]");
@@ -18,14 +18,22 @@ const handelRefreshPizzaList = () => {
 
 refreshPizzaLIstButton.addEventListener("click", handelRefreshPizzaList);
 
-// const handleCreatePizza = (event) => {
-//   event.preventDefoult()
-//   const newPizza = {
-//     name:EventTarget(pizzaName) ,
-//     price: ,
-
-//   }
-// };
+const handleCreatePizza = async (event) => {
+  event.preventDefault();
+  const ingredients = event.target.pizzaIngredients.value
+    .split(",")
+    .map((str) => str.trim());
+  const newPizza = {
+    name: event.target.pizzaName.value,
+    price: event.target.pizzaPrice.value,
+    ingredients: ingredients,
+    image: event.target.pizzaImg.value,
+  };
+  const result = await createPizza(newPizza);
+  console.log(result);
+  loadPizzes();
+  event.target.reset();
+};
 
 createForm.addEventListener("submit", handleCreatePizza);
 

@@ -11,6 +11,33 @@
         "Оливкова олія"
       ],
       "image": "https://grigliata.com.ua/wp-content/uploads/2023/04/Margarita.jpg"
+    },
+    {
+      "id": "66e6",
+      "name": "fvv",
+      "price": 200,
+      "ingredients": [
+        "fvkr f kvf vkfmdv"
+      ],
+      "image": "https://grigliata.com.ua/wp-content/uploads/2023/04/Margarita.jpg"
+    },
+    {
+      "id": "689a",
+      "name": "fvv",
+      "price": "200",
+      "ingredients": [
+        "fvkr f kvf vkfmdv"
+      ],
+      "image": "https://grigliata.com.ua/wp-content/uploads/2023/04/Margarita.jpg"
+    },
+    {
+      "id": "8f7c",
+      "name": "fvv",
+      "price": "1500",
+      "ingredients": [
+        "fvkr f kvf vkfmdv"
+      ],
+      "image": "https://grigliata.com.ua/wp-content/uploads/2023/04/Margarita.jpg"
     }
   ]
 }
